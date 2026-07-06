@@ -1,0 +1,238 @@
+/* === Reset Dasar === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* === Utility Colors === */
+.text-green { color: #2e7d32; }
+.text-gray { color: #757575; }
+
+/* === Header === */
+header {
+    background-color: #216e32; /* Hijau tua */
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.icon-header {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 14px;
+    font-weight: 300;
+    margin-bottom: 25px;
+}
+
+/* === Buttons === */
+.btn {
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.btn-outline:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.btn-submit {
+    background-color: #216e32;
+    color: white;
+    width: 100px;
+    padding: 12px;
+}
+
+.btn-submit:hover {
+    background-color: #1a5627;
+}
+
+/* === Layout Utama === */
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* === Card Kalkulator === */
+.card {
+    background: white;
+    width: 100%;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.card h2 {
+    font-size: 18px;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.input-group label i {
+    margin-right: 5px;
+}
+
+.input-wrapper input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+.input-wrapper input:focus {
+    border-color: #216e32;
+}
+
+/* === Box Hasil Biaya === */
+.hasil {
+    background-color: #e8f5e9; /* Hijau muda */
+    color: #2e7d32;
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 25px;
+    font-size: 15px;
+}
+
+.hasil strong {
+    font-weight: 700;
+}
+
+/* === Overlay & Popup Modal === */
+.overlay {
+    display: none; /* Awalnya sembunyi */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-box {
+    background: white;
+    width: 90%;
+    max-width: 500px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.form-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+.form-header h2 {
+    font-size: 16px;
+}
+
+.close-btn {
+    background-color: #216e32;
+    color: white;
+    border: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Input dengan Icon di dalam */
+.input-icon-group {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.input-icon-group i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+    font-size: 14px;
+}
+
+.input-icon-group input, 
+.input-icon-group select {
+    width: 100%;
+    padding: 12px 15px 12px 40px; /* Padding kiri lebih besar untuk space icon */
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    background-color: #fafafa;
+}
+
+.input-icon-group input:focus, 
+.input-icon-group select:focus {
+    border-color: #216e32;
+    background-color: white;
+}
+
+/* === Footer === */
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+    color: #666;
+    background-color: white;
+    border-top: 1px solid #eee;
+}

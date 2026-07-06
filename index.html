@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USTB - Pendaftaran Mahasiswa Baru</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <i class="fa-solid fa-graduation-cap icon-header"></i>
+            <h1>Universitas Satya Terra Bhinneka</h1>
+            <p>Selamat Datang Calon Mahasiswa Baru</p>
+            <button class="btn btn-outline" onclick="bukaForm()">
+                <i class="fa-regular fa-calendar"></i> Daftar Kegiatan Mahasiswa Baru
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <h2><i class="fa-solid fa-calculator text-green"></i> Kalkulator Biaya Kuliah</h2>
+            
+            <div class="input-group">
+                <label><i class="fa-solid fa-layer-group text-gray"></i> Masukkan nominal semester atau SKS ditambah</label>
+                <div class="input-wrapper">
+                    <input type="number" id="biaya" placeholder="Contoh: 3000000" oninput="hitungBiaya()">
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label><i class="fa-regular fa-money-bill-1 text-gray"></i> Masukkan jumlah semester (cth: 5, 6, 7, 8)</label>
+                <div class="input-wrapper">
+                    <input type="number" id="smt" placeholder="Contoh: 8" oninput="hitungBiaya()">
+                </div>
+            </div>
+
+            <div class="hasil" id="totalBox" style="display: none;">
+                Total Biaya yang harus dibayarkan: <strong id="totalRp">Rp 0</strong>
+            </div>
+        </div>
+    </main>
+
+    <div class="overlay" id="popup">
+        <div class="form-box">
+            <div class="form-header">
+                <h2>Form Pendaftaran Mahasiswa Baru</h2>
+                <button class="close-btn" onclick="tutupForm()">×</button>
+            </div>
+            
+            <form id="formDaftar">
+                <div class="input-icon-group">
+                    <i class="fa-regular fa-user"></i>
+                    <input type="text" id="nama" placeholder="Nama" required>
+                </div>
+                
+                <div class="input-icon-group">
+                    <i class="fa-regular fa-id-card"></i>
+                    <input type="text" id="nim" placeholder="NIM" required>
+                </div>
+                
+                <div class="input-icon-group">
+                    <i class="fa-solid fa-book"></i>
+                    <input type="text" id="jurusan" placeholder="Jurusan" required>
+                </div>
+                
+                <div class="input-icon-group">
+                    <i class="fa-solid fa-dollar-sign"></i>
+                    <select id="gelombang" required>
+                        <option value="" disabled selected>Pilih Gelombang</option>
+                        <option value="Gelombang 1">Gelombang 1</option>
+                        <option value="Gelombang 2">Gelombang 2</option>
+                    </select>
+                </div>
+                
+                <div class="input-icon-group">
+                    <i class="fa-regular fa-calendar"></i>
+                    <input type="text" id="tahun" placeholder="Tahun Ajaran (cth: 2024/2025)" required>
+                </div>
+                
+                <div class="input-icon-group">
+                    <i class="fa-regular fa-envelope"></i>
+                    <input type="email" id="email" placeholder="Email Aktif (cth: email@domain.com)" required>
+                </div>
+                
+                <button type="submit" class="btn btn-submit">
+                    <i class="fa-regular fa-paper-plane"></i> Kirim
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2024 Universitas Satya Terra Bhinneka. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
